@@ -1,192 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAJ CRICKET ANALYST | Match Analysis & Reports</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1764383624445148');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1764383624445148&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>RAJ CRICKET ANALYST Official</title>
-
-<!-- META PIXEL -->
-<script>
-!function(f,b,e,v,n,t,s){
-if(f.fbq)return;n=f.fbq=function(){
-n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)
-}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-
-fbq('init', '1764383624445148');
-fbq('track', 'PageView');
-fbq('track', 'ViewContent');
-</script>
-
-<script src="https://cdn.tailwindcss.com"></script>
-
-<style>
-body{
-background: linear-gradient(270deg,#020617,#0f172a,#020617);
-background-size: 400% 400%;
-animation: bgMove 10s ease infinite;
-font-family:sans-serif;
-margin:0;
-overflow:hidden;
-}
-
-@keyframes bgMove{
-0%{background-position:0% 50%}
-50%{background-position:100% 50%}
-100%{background-position:0% 50%}
-}
-
-.title{
-font-size:2.7rem;
-font-weight:900;
-color:#fff200;
-text-shadow:0 0 15px #fff200,0 0 30px #ffae00;
-animation: pulse 2s infinite;
-}
-
-.subtitle{
-color:#ffb300;
-font-weight:bold;
-letter-spacing:2px;
-}
-
-@keyframes pulse{
-0%{transform:scale(1)}
-50%{transform:scale(1.08)}
-100%{transform:scale(1)}
-}
-
-.telegrambtn{
-transition:0.4s;
-box-shadow:0 0 15px #00f2ff;
-}
-
-.telegrambtn:hover{
-transform:scale(1.12);
-box-shadow:0 0 25px #00f2ff,0 0 40px #0066ff;
-}
-
-.hurry{
-animation:pulse 1s infinite;
-color:#ff3b3b;
-font-weight:bold;
-}
-
-.glow{
-position:absolute;
-width:250px;
-height:250px;
-background:#00f2ff;
-filter:blur(150px);
-opacity:0.25;
-top:10%;
-left:15%;
-}
-
-.glow2{
-position:absolute;
-width:250px;
-height:250px;
-background:#ff00ff;
-filter:blur(150px);
-opacity:0.25;
-bottom:10%;
-right:15%;
-}
-</style>
-
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background-color: #0f172a; color: #ffffff; text-align: center; padding: 20px 15px; }
+        .container { max-width: 480px; margin: 0 auto; background: #1e293b; padding: 25px 20px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+        .badge { background: #ef4444; color: #fff; font-size: 12px; font-weight: bold; padding: 5px 12px; border-radius: 20px; display: inline-block; margin-bottom: 12px; text-transform: uppercase; }
+        h1 { font-size: 24px; font-weight: 800; color: #f8fafc; margin-bottom: 8px; }
+        p.subtitle { color: #94a3b8; font-size: 14px; margin-bottom: 20px; }
+        .features { text-align: left; background: #0f172a; padding: 15px; border-radius: 10px; margin-bottom: 25px; font-size: 14px; }
+        .features ul { list-style: none; }
+        .features li { margin-bottom: 10px; display: flex; align-items: center; color: #cbd5e1; }
+        .features li:last-child { margin-bottom: 0; }
+        .features li span { color: #22c55e; margin-right: 10px; font-weight: bold; }
+        .btn-telegram { display: block; width: 100%; background: #22c55e; color: #ffffff; text-decoration: none; font-size: 18px; font-weight: bold; padding: 16px; border-radius: 12px; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4); transition: transform 0.2s; }
+        .btn-telegram:active { transform: scale(0.98); }
+        .disclaimer { font-size: 11px; color: #64748b; margin-top: 25px; line-height: 1.4; border-top: 1px solid #334155; padding-top: 15px; }
+    </style>
 </head>
+<body>
 
-<body class="flex items-center justify-center min-h-screen text-center text-white px-6">
+    <div class="container">
+        <span class="badge">🔥 Verified Match Analysis</span>
+        <h1>RAJ CRICKET ANALYST</h1>
+        <p class="subtitle">Daily Cricket Stats, Pitch Reports & Match Insights</p>
 
-<div class="glow"></div>
-<div class="glow2"></div>
+        <div class="features">
+            <ul>
+                <li><span>✓</span> Pre-Match Pitch & Weather Report</li>
+                <li><span>✓</span> Head-to-Head Stats & Player Form</li>
+                <li><span>✓</span> Educational Cricket Insights</li>
+            </ul>
+        </div>
 
-<div>
+        <!-- Telegram Redirect Button -->
+        <a href="https://t.me/+fjPvm6JynKk0MDdl" onclick="trackSubscribe()" class="btn-telegram">
+            JOIN FREE TELEGRAM CHANNEL
+        </a>
 
-<h1 class="title">RAJ CRICKET ANALYST</h1>
-<p class="subtitle">(Official Telegram)</p>
+        <!-- Legal Disclaimer for Meta Compliance -->
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong> This website is for informational and educational cricket analysis purposes only. We do not promote or encourage any form of illegal activities or gambling.
+        </div>
+    </div>
 
-<div class="mt-6 text-xl flex justify-center gap-2 items-center">
-<span class="hurry">Hurry Up</span>
-<span id="countdown" class="text-yellow-400 text-4xl font-bold">30</span>
-<span>Sec Left</span>
-</div>
-
-<div class="mt-6 text-lg">
-<span class="text-red-500 text-3xl font-bold">99%</span>
-<span class="bg-gray-700 px-3 py-1 rounded">Accuracy</span>
-</div>
-
-<p class="mt-4 text-sm font-semibold">
-Join Karo Daily Updates 👇
-</p>
-
-<div class="mt-10">
-<a href="https://t.me/+fjPvm6JynKk0MDdl" id="joinBtn">
-<button class="telegrambtn px-8 py-4 rounded-xl font-bold text-white border-b-4 border-blue-800"
-style="background:linear-gradient(45deg,#00f2ff,#0066ff);">
-JOIN TELEGRAM 🚀
-</button>
-</a>
-</div>
-
-<p class="mt-6 text-sm uppercase font-semibold">
-🔥 RAJ CRICKET ANALYST <br>
-UPDATES COMMUNITY 👑
-</p>
-
-<p class="text-[10px] mt-5 text-gray-400">
-legal • not promoting any financial loss
-</p>
-
-</div>
-
-<script>
-
-let timeLeft = 30;
-let leadTracked = false;
-
-const countdown = document.getElementById("countdown");
-
-const timer = setInterval(() => {
-countdown.innerText = timeLeft;
-timeLeft--;
-
-if(timeLeft === 5){
-   if(!leadTracked){
-      fbq('track', 'Lead');
-      fbq('track', 'CompleteRegistration');
-      fbq('track', 'Subscribe');
-      leadTracked = true;
-   }
-}
-
-if(timeLeft < 0){
-clearInterval(timer);
-
-setTimeout(()=>{
-window.location.href = "https://t.me/+fjPvm6JynKk0MDdl";
-},1200);
-
-}
-},1000);
-
-document.getElementById("joinBtn").addEventListener("click", () => {
-if(!leadTracked){
-fbq('track', 'Lead');
-fbq('track', 'Subscribe');
-leadTracked = true;
-}
-});
-
-</script>
-
+    <script>
+        function trackSubscribe() {
+            // Fires 'Subscribe' event when user clicks button
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Subscribe');
+            }
+        }
+    </script>
 </body>
 </html>
